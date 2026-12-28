@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
         - 'astral-sh/ruff-action@v4.1.0'
-        - 'prefix-dev/setup-pixi@v0.11.3'
+        - 'prefix-dev/setup-pixi@v0.11.4'
     '.github/workflows/verify-actions-lock.yml':
         - 'actions/checkout@v7.0.1'
 dependencies:
@@ -20,8 +20,8 @@ dependencies:
         commit: 'sha1-278981a28ce3188b1e39527901f38254bf3aac89'
         owner_id: 115962839
         repo_id: 865075538
-    'prefix-dev/setup-pixi@v0.11.3':
-        ref: 'v0.11.3'
-        commit: 'sha1-9936258fee697aff89b3fed6ca1f80a382ef694e'
+    'prefix-dev/setup-pixi@v0.11.4':
+        ref: 'v0.11.4'
+        commit: 'sha1-d1af373bdf6d2a003fc7eb787cdc422fc85ab0aa'
         owner_id: 111356225
         repo_id: 686703662
